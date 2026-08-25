@@ -1,3 +1,5 @@
+
+
 # Accela
 _A GUI for [depotdownloadermod](https://github.com/SteamAutoCracks/DepotDownloaderMod/)_
 
@@ -19,4 +21,4 @@ Honestly, the real bloat is all that time spent obsessing over shaving off 2.3 M
 
 ## Not my code, not my project (Author Unknown), just hosting the code :)
 
-## Similiar Project: https://github.com/ciscosweater/Bifrost
+## Similar Project: https://github.com/ciscosweater/Bifrost
